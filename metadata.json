@@ -1,0 +1,6 @@
+{
+  "name": "SmartBank – Online Banking Management System",
+  "description": "A complete, modern banking management system with customer portals, admin monitoring, secure transactions, transfers, statements, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
